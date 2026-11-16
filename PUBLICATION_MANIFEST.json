@@ -1,0 +1,380 @@
+{
+  "version": "1.1.0",
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 90,
+      "sha256": "07aae031fda71f38d7b7892624f924dfa316e219f33d9c16ea7c3fbd56411032"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 718,
+      "sha256": "f3c1694d941a8167e0766c50a7fd8c56c1cbd65f2f3da06a05ea1794afe5114d"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/README.md",
+      "bytes": 8636,
+      "sha256": "6deaeddbec01586c2513d1786689513f3562a65f8603b182cd2c89ec7d8047ca"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/make_manifest.py",
+      "bytes": 3169,
+      "sha256": "3c148ae4116a104db48ee0459aac01387adb04b030cc6bfff683830bb9ad9e37"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/run_diagnostics.py",
+      "bytes": 11736,
+      "sha256": "e6daabb93a7ac0590f5c83c733d4e0524024a35879211ede6d6325201f640eda"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/run_interpretation.py",
+      "bytes": 3613,
+      "sha256": "3063d125d24ca9a64fdad3482e573a3910ca43423e77a779383a58c69b1de74f"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/run_monitor_constraints.py",
+      "bytes": 2350,
+      "sha256": "c16b7483a94f7dc06377d3e02a2ed4849edb042650e8dfb3d843116ba6242b40"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/run_sensitivity.py",
+      "bytes": 4851,
+      "sha256": "951d6a17a4af8ebcf698262a80d56d9de6e68b8e6a819826b23643ad006fd4f0"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/run_statistics.py",
+      "bytes": 30108,
+      "sha256": "a203be440d48c0c0726ba57d0152109f28e3218543fe50b6645a5be3a6970c52"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/sensitivity_classification.py",
+      "bytes": 16673,
+      "sha256": "b103ed277d2921e467fb2e76e406e7a76e782af8a91734d11c5486120cb23bd5"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/sensitivity_monitoring.py",
+      "bytes": 10561,
+      "sha256": "8bf850c4aab66d2f664317377f59fa689d86adea15a5db9b8e776620780fb14b"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/statistical_core.py",
+      "bytes": 6431,
+      "sha256": "f3e7d1075dc4d84f7a9ec340bb21ebe08e3ff813b5a03fb6c260a84120ce57ce"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/test_sensitivity_contract.py",
+      "bytes": 3000,
+      "sha256": "060839a2a045ca81cca09025336f6ce0db61c9dbfbd37bf74db822e46aa790b3"
+    },
+    {
+      "file": "02_Code/P10_statistical_analysis/test_statistical_core.py",
+      "bytes": 1585,
+      "sha256": "9b546bc7de2ca0171160330d345eec5acb4ccade5a6b27dc93f8d7ebf5eb618f"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/README.md",
+      "bytes": 6087,
+      "sha256": "8cfb5c4a068e2f2306f6447a82feba0f54fab4dbf0ac48e0a69a4d8ba6edeb83"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/README_P8.md",
+      "bytes": 680,
+      "sha256": "fac7448be58ed5582955d36d0afc2e6db66ee36da0680b913c471decfe5c530e"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/README_P9.md",
+      "bytes": 2755,
+      "sha256": "01b2dd7797caba593e96928902fe392ea85b01ab76750859f3f2671b7522ea37"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/config/P7_actual_environment.json",
+      "bytes": 631,
+      "sha256": "fb614edc533f55e945f0ff9289ca303c52a3d0c8b04ae413fd09385c08510f4d"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/config/frozen_environment.json",
+      "bytes": 627,
+      "sha256": "6b4db2457ff5584aad10aa79b8c60f76ff1497813a16a0ee21ad50381b511ace"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/config/monitor_record_roles.json",
+      "bytes": 41008,
+      "sha256": "de160c644b24079311cda3ad32fee0f5b11becb17a1fbd3df59551532803721c"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/config/person_allocations.json",
+      "bytes": 123698,
+      "sha256": "305477b763499cc1dabe552687aafdeacd628fbef0620cd7b0cc67dbfa7807c1"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/config/protocol.json",
+      "bytes": 28503,
+      "sha256": "9b333fcfb75748291d90730b3fd55b166ecff54c0521e7270478200244987f58"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/__init__.py",
+      "bytes": 106,
+      "sha256": "33726e159976f188182e559c225f83d23a51d8489ad020bbc2161fcd87fba657"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/adapters.py",
+      "bytes": 11766,
+      "sha256": "f9ab1287ecd5d7749481ff595e185aafaf08ea6bc486b4e0f94c69aeb3c2be0a"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/experiment_io.py",
+      "bytes": 8127,
+      "sha256": "12897ac69a9e220990ecd2fab7efa175ebeeeaa2799805a6d7a0a914da762ca2"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/full_classification.py",
+      "bytes": 11976,
+      "sha256": "40a5a962cd7202faa9196847810ade7eb56d5632b58f43e6c5074d80f8ae82c3"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/full_io.py",
+      "bytes": 7159,
+      "sha256": "cd5c7db4e2483cbc77f1a8f8bcbcff6168993c3f1d1b5f855ef91ff77986b0d8"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/full_monitor.py",
+      "bytes": 22656,
+      "sha256": "455cb3d5f3bd1455c3185389f4b2404377a54131bd0ca2aa19d95f51012e0d37"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/full_training.py",
+      "bytes": 3257,
+      "sha256": "fdb39a182c74c31ac588b08766b954fc93c62c3e5b94cf86b6a239caea973556"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/models.py",
+      "bytes": 7811,
+      "sha256": "bcd1b1eae0baebaf87906101cbe22c20f47ed5cb19070db1f3e8f32a150a93c1"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/monitoring.py",
+      "bytes": 11011,
+      "sha256": "035002ed6474687d76759d2a8ff6e58e8ab7a543b8de058e6a6e20b5fdc5f22e"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/persistence.py",
+      "bytes": 1991,
+      "sha256": "1aae899039d1ed4a4f4bf3eab96bb59bf1b0ed4c4fcb951baf04886ef79fc305"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/profiling.py",
+      "bytes": 1659,
+      "sha256": "5deb6c3fffa267f9bd7393918aae172261023ce08fe6b19722aa740425bd8476"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/protocol.py",
+      "bytes": 3153,
+      "sha256": "6715ae9ae383552b6012ea59f2d6cc692ebdb7efa968d22d8c3d1f625c33f99d"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/quick_classification.py",
+      "bytes": 21462,
+      "sha256": "14628824202993253067f2382bee77d4b2413f55b800447ab6c4780d6d80b168"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/quick_monitor.py",
+      "bytes": 18873,
+      "sha256": "04f2fa13f275271c0e61225ac561a74889cdadbee196fc6158063c7e914f3458"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/safety.py",
+      "bytes": 8780,
+      "sha256": "cdd80102cb0ccee2ddc51343b36f6d4e6191edfcb2ab324d24df0aebfe014cb7"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/schema.py",
+      "bytes": 3741,
+      "sha256": "3c87aea4cd8ab3530e0189ef5a33e45569d66212a7fd23dae870166f60c04ea5"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/signals.py",
+      "bytes": 7170,
+      "sha256": "88457f895c1c3da2a5fa20c64351d778c3fc70af2882f72e8b85bf6f1244a40b"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pmtools/statistics.py",
+      "bytes": 5068,
+      "sha256": "4523a5e5833f3b408b23d2ddd97bbb58a5b53be9caf0a3c9e1a7e147448d0b71"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/pyproject.toml",
+      "bytes": 570,
+      "sha256": "a18d5bd1ca04929633545f95a8b06dd1a47a9580cdcd9267057d3b5ad385da2a"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/requirements.txt",
+      "bytes": 295,
+      "sha256": "4799fa5c44a0fc3cb02beb0152b7ecdd3769970edc72d93a380a03453e95bf4e"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/scripts/run_full.py",
+      "bytes": 1263,
+      "sha256": "b6d10e762adb9f309becfc15df29966a7573f153972f122025a6edace62d2268"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/scripts/run_quick.py",
+      "bytes": 1083,
+      "sha256": "dc43e41ca10fdc6d685804374659fbeabce908bd935b037b8b728ca7ca6d470a"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/scripts/validate_dataset.py",
+      "bytes": 1783,
+      "sha256": "0be29eb75d2c6533c5e0139001c053ac2b3ea65e1e2f7b7753aeabff8903434b"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/tests/conftest.py",
+      "bytes": 939,
+      "sha256": "d7d992fe24d80f7b9574cc2d26f01cf0ae7e7c416f925ee3e661751dcf757347"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/tests/test_adapters_signals.py",
+      "bytes": 5222,
+      "sha256": "d4bfa21149421d76ee932656c0a1ff3c5078805892f14737bc271c86f8da3658"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/tests/test_full_pipeline.py",
+      "bytes": 7647,
+      "sha256": "bd50cf72f74e005e79de7870cdf5339532878408c2227fd5a724a98859fb480e"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/tests/test_integration_contract.py",
+      "bytes": 3451,
+      "sha256": "0e419d12cbaece639ced75f492da6dc23ae81b3e4bf88b7faaa69a4f63a66aa3"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/tests/test_models_safety.py",
+      "bytes": 7079,
+      "sha256": "8263edb90c74bea94af878f819783eca341f5b4d78211e8c2d8ce00a6c8bc553"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/tests/test_monitor_statistics.py",
+      "bytes": 6458,
+      "sha256": "5bc12f944b3525323b0a0b1c6ad1cbe84412564dabe96f8f3a594d620d223c85"
+    },
+    {
+      "file": "02_Code/physiological_tool_selection/tests/test_quick_pipeline.py",
+      "bytes": 5863,
+      "sha256": "6ae3b15d9d186d8ee2cb4c9887668c80222990d99b9f8414287a8bb5688ec973"
+    },
+    {
+      "file": "03_Data/qualified_indices.zip",
+      "bytes": 6829596,
+      "sha256": "0f6621d62293cf2adb843ba359f7672f1f5f33fa7532a1d91c8defa8d2b66ed9"
+    },
+    {
+      "file": "05_Research_Code/MEP_Revision/REPRODUCTION_EN.md",
+      "bytes": 2508,
+      "sha256": "1fb99a05ddc144e69a04b8482c7de9c36c63ad5d13d6fe2640700a27dd2f6702"
+    },
+    {
+      "file": "05_Research_Code/MEP_Revision/analysis_protocol.json",
+      "bytes": 5574,
+      "sha256": "95b7e75ecc37fef9b2918dfe831e4acc051365b2fa7b4d33c66a205c320c0d23"
+    },
+    {
+      "file": "05_Research_Code/MEP_Revision/audit_inputs.py",
+      "bytes": 1596,
+      "sha256": "8ff7794c36bf27e9e908eadb04b6f668bbd631d83d0e62a6dc6954c7a5a1393c"
+    },
+    {
+      "file": "05_Research_Code/MEP_Revision/final_diagnostics.py",
+      "bytes": 6248,
+      "sha256": "eac768f453210a91e47d7fd5bdf63a98a4d4c4b76e4f3db3d1313db5890c1329"
+    },
+    {
+      "file": "05_Research_Code/MEP_Revision/local_paths.py",
+      "bytes": 886,
+      "sha256": "04ae33ac998a12fd920e554233d3c74fba75d2ab03ed15eadd832eb3de0f6508"
+    },
+    {
+      "file": "05_Research_Code/MEP_Revision/mep_revision.py",
+      "bytes": 22130,
+      "sha256": "2ebec2f61487ddc7a8e3c47c680c5770f36c45517d45d25fc572d66346174bff"
+    },
+    {
+      "file": "05_Research_Code/MEP_Revision/reporting_diagnostics.py",
+      "bytes": 7653,
+      "sha256": "00ebe741ae85c327d3e19a2a48a5547430e2bba77b511b688d8fe0a03cb03801"
+    },
+    {
+      "file": "05_Research_Code/MEP_Revision/requirements_revision.txt",
+      "bytes": 103,
+      "sha256": "63a3818ab3e8d97381e3c782e9b3a0d7979c52d46bb855ca82fea05598deca31"
+    },
+    {
+      "file": "05_Research_Code/MEP_Revision/summarize_operating_points.py",
+      "bytes": 4338,
+      "sha256": "0e9e1b274076f306e14f9566faf2069bb8e96c53db7c43ac9fdaeaba5ced157b"
+    },
+    {
+      "file": "05_Research_Code/MEP_Revision/test_mep_revision.py",
+      "bytes": 2862,
+      "sha256": "7ad0cab2fab19531aaa6426de527e0d657788109dc5a1b2f3dfcc623c41f912b"
+    },
+    {
+      "file": "CITATION.cff",
+      "bytes": 781,
+      "sha256": "ee34f35e3345270dc994ac7430f8c9b7ff08df4436a7e56f33f805082e617cb3"
+    },
+    {
+      "file": "LICENSE_STATUS.md",
+      "bytes": 690,
+      "sha256": "c6609094b6fb05edae2689c75ff2b464d6cb907ae0b22ed4f0c48ceda0ffd60f"
+    },
+    {
+      "file": "README.md",
+      "bytes": 2338,
+      "sha256": "d9be01ee382a1c05d865a4f648e79b2bfd85def02e1fdfe685fcd7d1f717d471"
+    },
+    {
+      "file": "docs/DATA_DICTIONARY.md",
+      "bytes": 15251,
+      "sha256": "786162407e0a8d961d71462bd71ffb4349915ab79870651d000d37c06476ba1c"
+    },
+    {
+      "file": "docs/DATA_LAYOUT.md",
+      "bytes": 1795,
+      "sha256": "61877461be9987d8446dc0bf86f112473b47ed57c5406a0761d8cba26f0135c7"
+    },
+    {
+      "file": "docs/DATA_SOURCES.md",
+      "bytes": 4096,
+      "sha256": "805147600bc7af9580501dc5b3b98a592e1bd3793133ccdbf04332af36bcb55a"
+    },
+    {
+      "file": "docs/REPRODUCTION.md",
+      "bytes": 2638,
+      "sha256": "41fb83e1d9b5aeaa5a79df53e22bef9b02cfc7d5087ba99d13fd60871530edb2"
+    },
+    {
+      "file": "figures/MEP_Figures_EN.zip",
+      "bytes": 3863686,
+      "sha256": "087908f988c5fa06366034bbe9f4c9f105561a5eb13dbacb3ff034c5c12257c6"
+    },
+    {
+      "file": "reproduction/MEP_AF_Replay.zip",
+      "bytes": 7668561,
+      "sha256": "9b656ad5956f02b47d2659bcf2ffae2a412fa526adeec1a1e7a6487d5a0843cd"
+    },
+    {
+      "file": "reproduction/MEP_Derived_Data.zip",
+      "bytes": 665487,
+      "sha256": "9c110c8f6c0ff6b8012b4b18dafb84ba75a81b2be74f33c02684a158a91bc303"
+    },
+    {
+      "file": "reproduction/MEP_Fitted_Models.zip",
+      "bytes": 2952779,
+      "sha256": "fba6905a306ea752574490e2859746a77493ace1ae2c7c129b38a6e54b7d5bd5"
+    },
+    {
+      "file": "requirements.txt",
+      "bytes": 57,
+      "sha256": "b10801d027f30e070b7a4ed0860b44ceb3ecc3c04a5f7e0268e2751bd760b6f8"
+    }
+  ]
+}

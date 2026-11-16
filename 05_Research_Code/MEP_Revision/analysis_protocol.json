@@ -1,0 +1,250 @@
+{
+  "protocol": "MEP_RETROSPECTIVE_20261102_v1",
+  "frozen_at_utc": "2026-11-02T05:18:28.709860+00:00",
+  "test_results_previously_seen": true,
+  "new_confirmatory_claim": false,
+  "model_training": false,
+  "original_policy_target_call_fraction": 0.02513668586971588,
+  "specifications": [
+    {
+      "name": "original_attempt",
+      "kind": "attempt"
+    },
+    {
+      "name": "original_quality",
+      "kind": "quality"
+    },
+    {
+      "name": "original_fixed_fusion",
+      "kind": "fixed_fusion"
+    },
+    {
+      "name": "original_adaptive",
+      "kind": "adaptive"
+    },
+    {
+      "name": "uncertainty_matched",
+      "kind": "trigger",
+      "trigger": "uncertainty",
+      "target": 0.02513668586971588,
+      "seed": 20260921
+    },
+    {
+      "name": "uncertainty_rate_0",
+      "kind": "trigger",
+      "trigger": "uncertainty",
+      "target": 0,
+      "seed": 20260921
+    },
+    {
+      "name": "uncertainty_rate_0.025",
+      "kind": "trigger",
+      "trigger": "uncertainty",
+      "target": 0.025,
+      "seed": 20260921
+    },
+    {
+      "name": "uncertainty_rate_0.05",
+      "kind": "trigger",
+      "trigger": "uncertainty",
+      "target": 0.05,
+      "seed": 20260921
+    },
+    {
+      "name": "uncertainty_rate_0.1",
+      "kind": "trigger",
+      "trigger": "uncertainty",
+      "target": 0.1,
+      "seed": 20260921
+    },
+    {
+      "name": "uncertainty_rate_0.2",
+      "kind": "trigger",
+      "trigger": "uncertainty",
+      "target": 0.2,
+      "seed": 20260921
+    },
+    {
+      "name": "uncertainty_rate_0.5",
+      "kind": "trigger",
+      "trigger": "uncertainty",
+      "target": 0.5,
+      "seed": 20260921
+    },
+    {
+      "name": "uncertainty_rate_1",
+      "kind": "trigger",
+      "trigger": "uncertainty",
+      "target": 1,
+      "seed": 20260921
+    },
+    {
+      "name": "quality_matched",
+      "kind": "trigger",
+      "trigger": "quality",
+      "target": 0.02513668586971588,
+      "seed": 20260921
+    },
+    {
+      "name": "quality_rate_0",
+      "kind": "trigger",
+      "trigger": "quality",
+      "target": 0,
+      "seed": 20260921
+    },
+    {
+      "name": "quality_rate_0.025",
+      "kind": "trigger",
+      "trigger": "quality",
+      "target": 0.025,
+      "seed": 20260921
+    },
+    {
+      "name": "quality_rate_0.05",
+      "kind": "trigger",
+      "trigger": "quality",
+      "target": 0.05,
+      "seed": 20260921
+    },
+    {
+      "name": "quality_rate_0.1",
+      "kind": "trigger",
+      "trigger": "quality",
+      "target": 0.1,
+      "seed": 20260921
+    },
+    {
+      "name": "quality_rate_0.2",
+      "kind": "trigger",
+      "trigger": "quality",
+      "target": 0.2,
+      "seed": 20260921
+    },
+    {
+      "name": "quality_rate_0.5",
+      "kind": "trigger",
+      "trigger": "quality",
+      "target": 0.5,
+      "seed": 20260921
+    },
+    {
+      "name": "quality_rate_1",
+      "kind": "trigger",
+      "trigger": "quality",
+      "target": 1,
+      "seed": 20260921
+    },
+    {
+      "name": "random_matched",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0.02513668586971588,
+      "seed": 20260921
+    },
+    {
+      "name": "random_matched_seed20260922",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0.02513668586971588,
+      "seed": 20260922
+    },
+    {
+      "name": "random_matched_seed20260923",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0.02513668586971588,
+      "seed": 20260923
+    },
+    {
+      "name": "random_matched_seed20260924",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0.02513668586971588,
+      "seed": 20260924
+    },
+    {
+      "name": "random_matched_seed20260925",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0.02513668586971588,
+      "seed": 20260925
+    },
+    {
+      "name": "random_rate_0",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0,
+      "seed": 20260921
+    },
+    {
+      "name": "random_rate_0.025",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0.025,
+      "seed": 20260921
+    },
+    {
+      "name": "random_rate_0.05",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0.05,
+      "seed": 20260921
+    },
+    {
+      "name": "random_rate_0.1",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0.1,
+      "seed": 20260921
+    },
+    {
+      "name": "random_rate_0.2",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0.2,
+      "seed": 20260921
+    },
+    {
+      "name": "random_rate_0.5",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 0.5,
+      "seed": 20260921
+    },
+    {
+      "name": "random_rate_1",
+      "kind": "trigger",
+      "trigger": "random",
+      "target": 1,
+      "seed": 20260921
+    },
+    {
+      "name": "ablate_global_gain",
+      "kind": "global"
+    },
+    {
+      "name": "ablate_no_conformal",
+      "kind": "no_conformal"
+    },
+    {
+      "name": "ablate_spectral_quality",
+      "kind": "spectral"
+    }
+  ],
+  "alpha": 0.1,
+  "bootstrap_replicates": 10000,
+  "seed": 20260921,
+  "spectral_quality_formula": "(.30*band + .20*(1-entropy))/.50; replace primary quality only",
+  "loss_weights": [
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "secondary_costs": [
+    1,
+    3,
+    5,
+    10
+  ]
+}
