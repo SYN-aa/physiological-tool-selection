@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Please cite this research software and the accompanying article when its publication details become available."
+message: "Please cite the versioned release used for your analysis and the accompanying manuscript."
 type: software
-title: "Physiological Tool Selection: research software for quality-aware tool selection and selective physiological reporting"
+title: "PPG-guided selective ECG processing for perioperative classification of atrial fibrillation/flutter versus sinus rhythm"
 authors:
   - family-names: Shan
     given-names: Yuna
@@ -10,11 +10,14 @@ authors:
     email: junguo0407@cuit.edu.cn
   - family-names: Zhao
     given-names: Hao
-version: "1.1.0"
-abstract: "Participant-separated physiological tool-selection algorithms, statistical analysis and AF policy comparisons accompanying a multi-cohort research evaluation."
+version: "1.2.0"
+repository-code: "https://github.com/SYN-aa/physiological-tool-selection"
+url: "https://github.com/SYN-aa/physiological-tool-selection"
+abstract: "Research code, frozen replay inputs, fitted models, derived analysis tables and figure source data for PPG-guided selective ECG processing."
 keywords:
-  - physiological measurement
   - photoplethysmography
+  - electrocardiography
+  - atrial fibrillation
+  - atrial flutter
   - selective prediction
-  - conformal prediction
-  - tool selection
+  - perioperative monitoring
