@@ -1,0 +1,11 @@
+﻿display,numeric_source
+Cohort roles,Original qualified indices and VitalDB contribution flow; original manuscript Table 4
+AF operating points and coverage,provenance/strategy_summary_CI.csv; provenance/af_coverage_diagnostics_CI.csv; CNN values from original P10 derived tables
+Class-specific reporting,provenance/af_class_reporting_CI.csv
+Called/uncalled contribution,provenance/af_call_path_loss_CI.csv
+Crossed reporting and execution,results/routing.csv and results/paired.csv
+Leave-one-out stability,results/leave_one_out.csv
+Matched quality scores,"results/rhythm.csv, results/routing.csv"
+Latency,"Baseline clinical replay archive, original Table 14 and CPU profiling records; figures mapped separately"
+Prespecified comparisons and further original experiments,"Baseline P10 tables, supplement S8 and v1.1.0"
+MIMIC recording-level vote,results/mimic_records.csv and results/mimic_summary.csv
