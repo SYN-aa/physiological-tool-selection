@@ -1,0 +1,36 @@
+{
+  "raw_state_errors": {
+    "primary_probability": 5.750955267558311e-14,
+    "primary_quality": 0.0
+  },
+  "replays": [
+    {
+      "strategy": "original_attempt",
+      "report": 0,
+      "calls": 0,
+      "cost": 0
+    },
+    {
+      "strategy": "original_quality",
+      "report": 0,
+      "calls": 0,
+      "cost": 0,
+      "probability_max_abs_error": 5.750955267558311e-14
+    },
+    {
+      "strategy": "original_fixed_fusion",
+      "report": 0,
+      "calls": 0,
+      "cost": 0,
+      "probability_max_abs_error": 1.4710455076283324e-13
+    },
+    {
+      "strategy": "original_adaptive",
+      "report": 0,
+      "calls": 0,
+      "cost": 0,
+      "probability_max_abs_error": 3.770594947383188e-14
+    }
+  ],
+  "all_passed": true
+}

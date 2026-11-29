@@ -1,0 +1,14 @@
+{
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "executable": "E:\\codex聊天文件\\2026-11-01\\e-1-sci-oa-5\\work\\mep_analysis_env\\Scripts\\python.exe",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "joblib": "1.5.2",
+    "wfdb": "4.3.1"
+  },
+  "original_environment_restored_exactly": false,
+  "checkpoint_loading": "trusted local joblib parameter extraction without estimator refitting; explicit standardized logistic inference",
+  "cache_note": "offline feature cache; not evidence of conditional hardware acquisition or timings; numerical agreement must pass original saved predictions"
+}

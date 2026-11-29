@@ -1,24 +1,34 @@
-# Physiological Tool Selection
+# PPG-guided selective ECG processing
 
-Research software for *Quality-aware selective ECG processing and reporting for physiological monitoring*. The software evaluates when to process ECG recorded alongside PPG and when to report a rhythm decision. It also supports the heart-rate, experimental stress and continuous ECG analyses reported in the manuscript.
+Supporting research code and derived data for **PPG-guided selective ECG processing for perioperative classification of atrial fibrillation/flutter versus sinus rhythm**, by Yuna Shan, Jun Guo and Hao Zhao. Correspondence is junguo0407@cuit.edu.cn. The package is prepared for GitHub release **v1.2.0**, combining the baseline v1.1.0 computations with Supplementary Analysis v1.2.
 
-| Location | Contents |
+## Package contents
+
+| Location | Supporting materials |
 |---|---|
-| `02_Code` | Signal processing, classifiers, conditional ECG processing, reporting, monitoring, participant-level statistics and tests |
-| `03_Data/qualified_indices.zip` | Fixed participant, record and window qualification indices |
-| `05_Research_Code/MEP_Revision` | AF/AFL trigger comparisons, component analyses, reporting diagnostics and operating-point tables |
-| `reproduction/MEP_AF_Replay.zip` | Saved AF probabilities and decisions, reference predictions and diagnostics |
+| `02_Code/` | Signal processing, training, inference and statistical-analysis code |
+| `03_Data/qualified_indices.zip` | Frozen participant, record and window eligibility indices |
+| `05_Research_Code/MEP_Revision/` | Frozen-model replay and supporting diagnostics |
+| `analysis/` | Five additional analysis/verification programs, twelve result CSVs and provenance |
+| `reproduction/MEP_AF_Replay.zip` | Frozen AF probabilities, original decisions and replay diagnostics |
+| `reproduction/MEP_Fitted_Models.zip` | Trained checkpoints, policy parameters and calibration settings |
 | `reproduction/MEP_Derived_Data.zip` | Participant-level and aggregate statistical tables |
-| `reproduction/MEP_Fitted_Models.zip` | 16 fitted checkpoints across eight task and model-family runs, with policy and calibration settings |
-| `figures/MEP_Figures_EN.zip` | 11 manuscript figures and seven supplementary figures, source tables and figure provenance |
-| `docs` | Source releases, data layout, full-run commands and table definitions |
+| `figures/` | Figure source data, the Figure 3 plotting program and a map to the paper's figures |
+| `docs/` | Source access routes, data dictionaries and reproduction commands |
+| `tools/verify_package.py` | SHA-256 inventory check |
 
-## Reproduce the saved-result analyses
+The primary evaluation uses 60 held-out VitalDB patients and 5,813 eligible 10-second windows. ECG calls average 4.39% across patients, corresponding to 231 pooled calls. The MIMIC PERform AF replay uses 19 AF and 16 non-AF recordings. That cohort had previously informed development or early comparisons, and its results describe transfer at recording level.
 
-The [reproduction guide](05_Research_Code/MEP_Revision/REPRODUCTION_EN.md) gives the extraction and execution commands. It uses Python 3.13.9 with the pinned analysis dependencies and the supplied probability and decision records. The commands reproduce the 35 AF/AFL strategy settings, coverage and reporting diagnostics, and the AF/AFL and SHDB-AF operating-point tables.
+## Reproduction
 
-## Run the waveform pipelines
+Follow [REPRODUCTION_GITHUB.md](docs/REPRODUCTION_GITHUB.md) from the repository root with Python 3.13.9 and the pinned analysis dependencies. The commands extract the three complementary baseline archives, replay 35 frozen-model settings, reproduce the added comparisons, and verify their scientific endpoints. The source-label audit and MIMIC replay use separately downloaded provider files.
 
-Use the recorded Python 3.12.4 CPU environment and dependency pins. Acquire the [source recordings](docs/DATA_SOURCES.md) and prepare the files using the [source-data layout](docs/DATA_LAYOUT.md). VitalDB uses qualified native-rate paired-window NPZ files. The [full reproduction guide](docs/REPRODUCTION.md) describes the full-run and statistical commands. The source providers distribute the original recordings.
+[DATA_SOURCES.md](docs/DATA_SOURCES.md) identifies the source recordings and terms. [DATA_LAYOUT.md](docs/DATA_LAYOUT.md) and [REPRODUCTION.md](docs/REPRODUCTION.md) describe the full waveform-based pipelines and their recorded environment.
 
-For citation, use the tag of the release used for the analysis. See [citation metadata](CITATION.cff) and [software and data reuse terms](LICENSE_STATUS.md).
+Figure source tables are in `figures/source_data/`. The map [FIGURE_DATA_MAP.csv](figures/FIGURE_DATA_MAP.csv) links the seven main and twelve supplementary figures to standalone tables or archive members. The `!` separator identifies a member inside a ZIP. Rebuild Figure 3 with `python figures/figure3/draw_figure3.py`; its input tables match the archived paired contrasts.
+
+## Access and citation
+
+Source recordings remain available through their providers under the terms in [DATA_SOURCES.md](docs/DATA_SOURCES.md). Software rights status and third-party notices are documented in [LICENSE_STATUS.md](LICENSE_STATUS.md).
+
+Use the versioned release URL and `CITATION.cff` to cite the exact supporting package. [Baseline v1.1.0](https://github.com/SYN-aa/physiological-tool-selection/releases/tag/v1.1.0) identifies the original public computations. Before documentation updates, its 76 files were checked against commit `155791c7e4ff12ab8d143500ff3fe2601e5a6c12`. Scientific code and frozen input bytes retain that provenance. The current file inventory is `PUBLICATION_MANIFEST.json`.

@@ -46,3 +46,16 @@ scratch/
 /all_person_endpoints.csv
 /README_AF_Replay_EN.md
 /README_Fitted_Models_EN.md
+
+# Frozen supplemental results tracked in the publication release.
+!analysis/results/
+!analysis/results/**
+/reproduced/
+/figures/figure3/exports/
+/figures/*.pdf
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.synctex.gz

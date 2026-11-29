@@ -15,6 +15,7 @@ grant a new data licence. Keep the raw-data directory separate from results.
 | Stress-Predict | https://doi.org/10.3390/s22218135 ; https://github.com/italha-d/Stress-Predict-Dataset | Main 30-person paired external experimental stress/non-stress evaluation |
 | Wearable Device 1.0.1 | https://doi.org/10.13026/he0v-tf17 ; descriptive paper https://doi.org/10.1038/s41597-025-04845-9 | Separate supplementary V1/V2 protocols, 18/17 people |
 | SHDB-AF 1.0.1 | https://physionet.org/content/shdb-af/1.0.1/ ; https://doi.org/10.13026/n6yq-fq90 | Long-record AF/AFL monitoring; 30 evaluation people, 32 records, 167 qualifying onsets |
+| MIMIC PERform AF/non-AF, MIMIC PERform Datasets 2.0 | https://doi.org/10.5281/zenodo.15906524 ; https://ppg-beats.readthedocs.io/en/latest/datasets/mimic_perform_af/ | Descriptive ICU replay, 19 AF and 16 non-AF recordings; cohort previously used during development or early comparisons |
 
 
 ## Data use and interpretation
@@ -34,3 +35,16 @@ All data used in this study were fully de-identified and cannot be linked back t
 ## Code and access
 
 The repository contains the software and qualification indices. The reproduction archives provide derived results and fitted settings.
+
+
+## Provider-specific reuse conditions
+
+VitalDB 1.0.0 waveforms (https://doi.org/10.13026/czw8-9p62) and VitalDB Arrhythmia 1.0.0 labels (https://doi.org/10.13026/axd6-wm13) are publicly available under CC BY 4.0. Preserve the provider citations when reusing the derived case-level results.
+
+The AF and non-AF extracts in MIMIC PERform Datasets v2.0 carry the Open Data Commons Open Database License v1.0. Their source license credits the MIMIC-III Waveform Database (https://doi.org/10.13026/c2607m) and Bashar's rhythm annotations (https://doi.org/10.6084/m9.figshare.12149091.v1). The latter annotations are under CC BY 4.0. The included provider notice is in analysis/provenance/MIMIC_PERform_source_LICENSE.txt. The original waveform archives are obtained from the provider.
+
+The WESAD provider permits scientific, non-commercial use with credit to the owners. Its terms and download are at https://ubi29.informatik.uni-siegen.de/usi/data_wesad.html. The UCI record redirects licensing questions to that provider. This condition concerns the supplementary stress task.
+
+For PPG-Sport, the source revision used here contains no explicit raw-recording redistribution license in its root listing or README. Obtain its recordings from https://github.com/LaserHu/PPG-Sport/tree/79e6f81448ddc2d038b784e0c02c08cf75ea2719. Users should resolve any further redistribution permission with the source provider.
+
+PPG-DaLiA (https://doi.org/10.24432/C53890) and GalaxyPPG 1.0.0 (https://doi.org/10.5281/zenodo.14635823) list CC BY 4.0. Wearable Device 1.0.1 and SHDB-AF 1.0.1 carry ODC Attribution v1.0 in the acquired provider license files. The Stress-Predict repository supplies its own MIT notice. Consult each exact source release for the applicable data terms.

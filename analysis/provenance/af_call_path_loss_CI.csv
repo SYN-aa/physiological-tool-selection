@@ -1,0 +1,4 @@
+component,estimate,low,high,people,bootstrap_replicates,seed,denominator,analysis
+called,-0.007115007756271355,-0.010078689692530602,-0.004383958142119046,60,10000,20260921,all windows within participant; equal rhythm-class weights,descriptive paired decomposition; not causal attribution
+uncalled,-0.007034520321253171,-0.01110621389256769,-0.0034326928107481524,60,10000,20260921,all windows within participant; equal rhythm-class weights,descriptive paired decomposition; not causal attribution
+total,-0.014149528077524526,-0.01975209729857531,-0.009255847371676179,60,10000,20260921,all windows within participant; equal rhythm-class weights,descriptive paired decomposition; not causal attribution

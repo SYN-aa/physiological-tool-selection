@@ -19,7 +19,7 @@ python -B 05_Research_Code/MEP_Revision/summarize_operating_points.py --person-e
 
 The replay uses the supplied AF probability cache and the fitted benefit policy. It writes 35 strategies to `06_Research_Results/Reproduction_Run`. Set `MEP_OUTPUT_DIR` to choose another output location. The diagnostics read saved records in `06_Research_Results/MEP_Revision`. The table script writes the AF/AFL rhythm-specific summaries, the paired rhythm-specific intervals and the SHDB-AF monitoring operating points. Paired AF/AFL intervals use 10000 draws with seed 20260921.
 
-The two result archives contain the tables and derived signals used for this replay. The model archive supplies the original AF policy and the fitted checkpoints for the other manuscript experiments. The figure archive is a standalone collection of final illustrations and their source tables.
+The two result archives contain the tables and derived signals used for this replay. The model archive supplies the original AF policy and the fitted checkpoints for the other manuscript experiments. Figure source tables and their current mapping are supplied under figures/.
 
 ## Rebuild waveform inputs and run full experiments
 
